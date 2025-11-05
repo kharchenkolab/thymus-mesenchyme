@@ -1,4 +1,6 @@
-# Code for the paper "Thymic mesenchymal niche cells drive T cell immune regeneration"
+# Code for the paper "Mesenchymal thymic niche cells enable regeneration of the adult thymus and T cell immunity"
+
+> *Update*: the paper now is out in [Nature Biotechnology](https://doi.org/10.1038/s41587-025-02864-w)
 
 Code for *Gustafsson et al.* scRNA-Seq analysis of thymic mesenchymal cells. AnnData and conos objects are available from Zenodo repository (https://doi.org/10.5281/zenodo.6656930).
 
@@ -13,3 +15,19 @@ Code for *Gustafsson et al.* scRNA-Seq analysis of thymic mesenchymal cells. Ann
   - `06_Beta_regression.ipynb`: some statistical computations ([view](https://nbviewer.org/github/kharchenkolab/thymus-mesenchyme/blob/main/ipynb_notebooks/06_Beta_regression.ipynb)),
   - `07_Figures.ipynb`: figures preparation ([view](https://nbviewer.org/github/kharchenkolab/thymus-mesenchyme/blob/main/ipynb_notebooks/07_Figures.ipynb));
 - `tools` contains additional functions that are used in Jupyter notebooks.
+
+## Citation
+
+```BibTeX
+@article{Gustafsson2025Mesenchymal,
+	author = {Gustafsson, Karin and Isaev, Sergey and Mirsanaye, Kamdin and Hofmann, Johanna and Kooshesh, Kameron A. and Baryawno, Ninib and Kiem, Anna and Severe, Nicolas and Zhao, Ting and Scadden, Elizabeth W. and Spencer, Joel A. and Burns, Christian and Akilan, Kumaran and Barkas, Nikolaos and Gessessew, Hayalneh and Kokkaliaris, Konstantinos D. and Lin, Charles P. and Kharchenko, Peter V. and Scadden, David T.},
+	journal = {Nature Biotechnology},
+	doi = {10.1038/s41587-025-02864-w},
+	issn = {1087-0156},
+	year = {2025},
+	month = {oct 30},
+	publisher = {{Springer Science and Business Media LLC}},
+	title = {Mesenchymal thymic niche cells enable regeneration of the adult thymus and {T} cell immunity},
+	url = {http://dx.doi.org/10.1038/s41587-025-02864-w},
+}
+```
